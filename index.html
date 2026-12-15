@@ -997,12 +997,13 @@ function renderChatHead(){ const a=safeUrl(S.ai.avatar); $("#aiAv").innerHTML=a?
 function updateNote(){ $("#cnote").textContent=DB&&MYID?"ข้อความส่งถึงทีมงานด้วย ทีมงานอ่านและตอบต่อได้":`คุยกับผู้ช่วยได้เลย ถ้าต้องการให้ทีมงานติดต่อกลับ โทร ${S.contact.phone}` }
 const MACT={"ดูแบบบ้าน":["works","house","ดูแบบบ้านในแอพ"],"ประเมินงบ":["calc","calc","ประเมินงบ"],"สเปกงาน":["scope","doc","ดูสเปกงาน"],"งวดจ่าย":["steps","doc","ดูงวดจ่าย"]};
 const MACT_RE=/\[(ดูแบบบ้าน|ประเมินงบ|สเปกงาน|งวดจ่าย|ทีมงาน)\]/g;
+function linkify(escaped){ return escaped.replace(/https?:\/\/[^\s<"]+[^\s<".,;:!?)\]]/g,u=>`<a href="${u}" target="_blank" rel="noopener noreferrer">${u}</a>`) }
 function msgBody(m){ let t=String(m.t||""); const acts=[];
   if(m.r!=="u"){ const pl=linkUrl(S.brand.plans)?S.brand.plans:""; if(pl&&t.includes(pl)){ t=t.split(pl).join("").replace(/\n[ \t]*\n/g,"\n"); acts.push("ดูแบบบ้าน") }
     t=t.replace(MACT_RE,(_,k)=>{ acts.push(k); return "" }).replace(/[ \t]+\n/g,"\n").replace(/[ \t]{2,}/g," ").trim() }
   const team=acts.includes("ทีมงาน"); const u=[...new Set(acts.filter(k=>k!=="ทีมงาน"))].slice(0,3);
   const tb=team?`<a class="btn sm" href="${esc(lineHref()||"#")}" target="_blank" rel="noopener">${ic("chat")}ส่งต่อทาง LINE</a><a class="btn sm line" href="${telHref()}">${ic("phone")}โทรเลย</a>`:"";
-  return esc(t)+((u.length||team)?`<span class="macts">${u.map(k=>`<button class="btn sm" data-go="${MACT[k][0]}">${ic(MACT[k][1])}${MACT[k][2]}</button>`).join("")}${tb}</span>`:"") }
+  return linkify(esc(t))+((u.length||team)?`<span class="macts">${u.map(k=>`<button class="btn sm" data-go="${MACT[k][0]}">${ic(MACT[k][1])}${MACT[k][2]}</button>`).join("")}${tb}</span>`:"") }
 function renderMsgs(typing){ const all=[{r:"a",t:S.ai.greet,id:"g"},...chat.msgs];
   $("#msgs").innerHTML=all.map(m=>`<div class="m ${m.r}">${msgBody(m)}${m.img&&/^data:image\//.test(m.img)?`<img src="${esc(m.img)}" alt="รูปหน้างาน">`:""}${m.r==="d"?"<small>ทีมงาน</small>":""}</div>`).join("")+(typing!==undefined?`<div class="m a ${typing?"":"typing"}">${esc(String(typing||"กำลังพิมพ์…").replace(MACT_RE,""))}</div>`:"");
   const box=$("#msgs"); box.scrollTop=box.scrollHeight }
