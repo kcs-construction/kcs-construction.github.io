@@ -1,6 +1,6 @@
 {
   "ai": {
-    "avatar": "",
+    "avatar": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTYgMjU2Ij4gPGRlZnM+IDxsaW5lYXJHcmFkaWVudCBpZD0iYmciIHgxPSIwIiB5MT0iMCIgeDI9IjAiIHkyPSIxIj4gPHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjZmRmMWU2Ii8+IDxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2Y2ZGNjMiIvPiA8L2xpbmVhckdyYWRpZW50PiA8L2RlZnM+IDxyZWN0IHdpZHRoPSIyNTYiIGhlaWdodD0iMjU2IiByeD0iNTYiIGZpbGw9InVybCgjYmcpIi8+IDxwYXRoIGQ9Ik01NiAyNTYgQzU2IDE5NiA4OCAxNzYgMTI4IDE3NiBDMTY4IDE3NiAyMDAgMTk2IDIwMCAyNTYgWiIgZmlsbD0iIzJmNmY4ZiIvPiA8cmVjdCB4PSIxMTIiIHk9IjE2MCIgd2lkdGg9IjMyIiBoZWlnaHQ9IjI2IiByeD0iOCIgZmlsbD0iI2YyYzdhNSIvPiA8ZWxsaXBzZSBjeD0iMTI4IiBjeT0iMTI0IiByeD0iNTgiIHJ5PSI2MiIgZmlsbD0iI2Y4ZDJiMSIvPiA8cGF0aCBkPSJNNzIgMTEwIEM3MCA3OCA5NiA2NiAxMjggNjYgQzE2MCA2NiAxODYgNzggMTg0IDExMCBDMTc2IDkyIDE1NiA4NiAxMjggODYgQzEwMCA4NiA4MCA5MiA3MiAxMTAgWiIgZmlsbD0iIzNiMmEyMCIvPiA8cGF0aCBkPSJNNjAgMTA0IEM2MCA2MCA5MiAzNiAxMjggMzYgQzE2NCAzNiAxOTYgNjAgMTk2IDEwNCBMMTk2IDExMiBMNjAgMTEyIFoiIGZpbGw9IiNmMjhjMWUiLz4gPHJlY3QgeD0iNTAiIHk9IjEwNCIgd2lkdGg9IjE1NiIgaGVpZ2h0PSIxNCIgcng9IjciIGZpbGw9IiNlMDcwMWEiLz4gPHBhdGggZD0iTTk2IDUyIEMxMDQgNDQgMTE2IDQwIDEyOCA0MCIgc3Ryb2tlPSIjZmZkMjlhIiBzdHJva2Utd2lkdGg9IjYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgZmlsbD0ibm9uZSIgb3BhY2l0eT0iLjgiLz4gPGNpcmNsZSBjeD0iMTA0IiBjeT0iMTMyIiByPSI3IiBmaWxsPSIjMmIxZDE0Ii8+IDxjaXJjbGUgY3g9IjE1MiIgY3k9IjEzMiIgcj0iNyIgZmlsbD0iIzJiMWQxNCIvPiA8Y2lyY2xlIGN4PSIxMDYiIGN5PSIxMzAiIHI9IjIuMiIgZmlsbD0iI2ZmZiIvPiA8Y2lyY2xlIGN4PSIxNTQiIGN5PSIxMzAiIHI9IjIuMiIgZmlsbD0iI2ZmZiIvPiA8Y2lyY2xlIGN4PSI5MCIgY3k9IjE1MCIgcj0iOCIgZmlsbD0iI2YyOWI4YSIgb3BhY2l0eT0iLjU1Ii8+IDxjaXJjbGUgY3g9IjE2NiIgY3k9IjE1MCIgcj0iOCIgZmlsbD0iI2YyOWI4YSIgb3BhY2l0eT0iLjU1Ii8+IDxwYXRoIGQ9Ik0xMTAgMTU0IFExMjggMTcwIDE0NiAxNTQiIHN0cm9rZT0iIzJiMWQxNCIgc3Ryb2tlLXdpZHRoPSI1IiBzdHJva2UtbGluZWNhcD0icm91bmQiIGZpbGw9Im5vbmUiLz4gPC9zdmc+",
     "chips": [
       "แบ่งจ่ายกี่งวด",
       "สเปกวัสดุมีอะไรบ้าง",
@@ -8,7 +8,7 @@
       "จองคิวยังไง",
       "ขอดูแบบบ้าน"
     ],
-    "greet": "สวัสดีครับ ผมน้องเค ผู้ช่วยของ K.C.S ช่างก่อสร้าง สวัสดีครับ 😊\n\nทางเรารับสร้างทั่วไทยยินดีให้บริการครับ\n\nสามารถติดตามผลงานและอัปเดตงานก่อสร้างของเราได้ที่ 👇🏻\n\n🎬 TikTok:\nhttps://www.tiktok.com/@hood4230?_r=1&_t=ZS-99OO5pqWREa\n\n🏗️ ชมรายละเอียดแบบบ้านและรายละเอียดงวดงานอื่นๆของKCS:\nhttps://kokopo.my.canva.site/k-c-s\n\nขอบคุณที่ไว้วางใจ KCS ช่างก่อสร้าง ครับ 🙏🏻",
+    "greet": "สวัสดีครับ ผมน้องเค ผู้ช่วยของ K.C.S ช่างก่อสร้าง สวัสดีครับ 😊\n\nทางเรารับสร้างทั่วไทยยินดีให้บริการครับ\n\nสามารถติดตามผลงานและอัปเดตงานก่อสร้างของเราได้ที่ 👇🏻\n\n🎬 TikTok:\nhttps://www.tiktok.com/@hood4230?_r=1&_t=ZS-99OO5pqWREa\n\n🏗️ ชมรายละเอียดแบบบ้านและรายละเอียดงวดงานอื่นๆของKCS:\nในหน้า ผลงาน ของแอพนี้\n\nขอบคุณที่ไว้วางใจ KCS ช่างก่อสร้าง ครับ 🙏🏻",
     "handoff": "เรื่องนี้ขอให้ทีมช่างติดต่อกลับเพื่อให้ข้อมูลที่ถูกต้องนะครับ ฝากชื่อกับเบอร์โทรไว้ได้เลย หรือโทร 083 431 7893",
     "kb": [
       {
