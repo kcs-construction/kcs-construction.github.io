@@ -959,8 +959,9 @@ function keywordAnswer(q){ q=q.toLowerCase(); let best=null,bs=0;
   const pool=[...S.ai.kb.map(k=>({keys:(k.k||"").split(/[,，]/).concat(k.q),a:k.a})),...S.faq.map(f=>({keys:[f.q,...f.q.split(/\s+/)],a:f.a}))];
   for(const p of pool){ let s=0; for(let k of p.keys){ k=String(k||"").trim().toLowerCase(); if(k.length>=2&&!/^(\d{1,2}|0+)$/.test(k)&&q.includes(k)) s+=k.length>4?2:1 } if(s>bs){bs=s;best=p} }
   return best?best.a:"" }
+const AI_URL="https://kcs-chat.chwratnsrisa.workers.dev";
 async function aiAnswer(hist,onText){ const last=hist.filter(m=>m.r==="u").pop()?.t||"";
-  if(SAMPLE&&S.ai.on){ const convo=hist.slice(-14).map(m=>(m.r==="u"?"ลูกค้า: ":m.r==="d"?"ทีมงาน: ":"ผู้ช่วย: ")+m.t+(m.img?" [แนบรูปหน้างาน 1 รูป ผู้ช่วยมองไม่เห็นรูป ให้ขอบคุณและบอกว่าทีมช่างจะดูรูปแล้วติดต่อกลับ]":"")).join("\n");
+  if(S.ai.on&&(SAMPLE||AI_URL)){ const convo=hist.slice(-14).map(m=>(m.r==="u"?"ลูกค้า: ":m.r==="d"?"ทีมงาน: ":"ผู้ช่วย: ")+m.t+(m.img?" [แนบรูปหน้างาน 1 รูป ผู้ช่วยมองไม่เห็นรูป ให้ขอบคุณและบอกว่าทีมช่างจะดูรูปแล้วติดต่อกลับ]":"")).join("\n");
     const prompt=`คุณคือ "${S.ai.name}" ผู้ช่วยตอบแชทลูกค้าของ ${S.brand.name} ซึ่งเป็นผู้รับเหมาก่อสร้าง
 บุคลิกและวิธีตอบที่เจ้าของกำหนด: ${S.ai.persona}${PROF&&!devOn?`
 ลูกค้าที่คุยอยู่ชื่อ: คุณ${PROF.name}${PROF.prov?" อยู่จังหวัด"+PROF.prov:""} (เรียกชื่อได้อย่างเป็นธรรมชาติ ไม่ต้องถามชื่อหรือเบอร์ซ้ำ ทีมงานมีเบอร์ติดต่อแล้ว)`:""}
@@ -980,7 +981,7 @@ ${knowledge()}
 ${convo}
 
 เขียนเฉพาะคำตอบถัดไปของผู้ช่วยถึงลูกค้า`;
-    try{ const r=await SAMPLE(prompt,{cache:false,onText:o=>onText&&onText(o.text)}); const t=(r.text||"").trim(); if(t) return {text:t,how:"ai"} }
+    try{ let t=""; if(SAMPLE){ const r=await SAMPLE(prompt,{cache:false,onText:o=>onText&&onText(o.text)}); t=(r.text||"").trim() } else { const res=await fetch(AI_URL,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({prompt})}); t=((await res.json()).text||"").trim() } if(t) return {text:t,how:"ai"} }
     catch(e){ if(e&&e.code==="not_granted") SAMPLE=null }
   }
   const k=keywordAnswer(last); return {text:k||(S.ai.handoff+" [ทีมงาน]"),how:"kw"} }
