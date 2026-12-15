@@ -984,7 +984,7 @@ ${convo}
 คำถามล่าสุดของลูกค้า: "${last}"
 งานของคุณคือตอบคำถามนี้ก่อน โดยเริ่มประโยคแรกด้วยคำตอบจริงจากความรู้ด้านบน ห้ามทักทายซ้ำ ห้ามขอข้อมูลก่อนตอบ และค่อยชวนส่งข้อมูลเพิ่มท้ายข้อความเท่านั้น
 เขียนเฉพาะคำตอบถัดไปของผู้ช่วยถึงลูกค้า`;
-    try{ let t=""; if(SAMPLE){ const r=await SAMPLE(prompt,{cache:false,onText:o=>onText&&onText(o.text)}); t=(r.text||"").trim() } else { const res=await fetch(AI_URL,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({prompt})}); t=((await res.json()).text||"").replace(/\*\*/g,"").trim() } if(t) return {text:t,how:"ai"} }
+    try{ let t=""; if(SAMPLE){ const r=await SAMPLE(prompt,{cache:false,onText:o=>onText&&onText(o.text)}); t=(r.text||"").trim() } else { const res=await fetch(AI_URL,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({prompt}),signal:AbortSignal.timeout(30000)}); t=((await res.json()).text||"").replace(/\*\*/g,"").trim() } if(t) return {text:t,how:"ai"} }
     catch(e){ if(e&&e.code==="not_granted") SAMPLE=null }
   }
   const k=keywordAnswer(last); return {text:k||(S.ai.handoff+" [ทีมงาน]"),how:"kw"} }
