@@ -1217,6 +1217,8 @@ $("#topMe").onclick=()=>{ if(PROF) go("me"); else signIn() };
 document.addEventListener("click",e=>{ if(e.target.closest("[data-signin]")) signIn() });
 
 /* ---------- start ---------- */
+(async()=>{
+try{ const r=await withTO(fetch("data/site.json",{cache:"no-store"}),5000); if(r.ok){ const j=await r.json(); if(j&&j.brand){ seed=j; S=merge(DEF,ls.get("site")||seed||{}); if(typeof fix==="function") fix() } } }catch(e){}
 applyTheme(); render(); updateNote();
 if(ls.get("dev")) setDev(true);
 const h=location.hash.slice(1); if(["works","chat","calc","me"].includes(h)) go(h);
@@ -1224,6 +1226,7 @@ if(chat.msgs.length>seenCount&&chat.msgs.slice(seenCount).some(m=>m.r==="d")) $(
 palApply();
 if(!ls.get("palHi")) setTimeout(()=>{ if(page!=="chat"&&palShown()&&$$(".modal.on").length===0){ palSay("สวัสดีครับ! แตะผมเพื่อฟังความรู้ช่าง ไม่ซ้ำกันเลย ลากผมไปวางตรงไหนก็ได้นะ",true); ls.set("palHi",1) } },2200);
 loadCloud();
+})();
 if(!ART&&"serviceWorker" in navigator&&location.protocol==="https:"){ try{navigator.serviceWorker.register("sw.js").catch(()=>{})}catch(e){} }
 }
 </script>
