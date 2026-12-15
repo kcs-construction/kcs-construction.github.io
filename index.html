@@ -206,7 +206,7 @@ body.dev .ed{display:inline-flex;align-items:center;gap:4px}
 /* mascot */
 .pal{position:fixed;z-index:39;width:80px;height:92px;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;outline:none;left:0;top:0}
 .pal:focus-visible{outline:3px solid var(--acc);outline-offset:4px;border-radius:20px}
-.pal svg{width:100%;height:100%;overflow:visible;display:block;filter:drop-shadow(0 6px 8px rgba(0,0,0,.22))}
+.pal img{width:100%;height:100%;object-fit:contain;display:block;pointer-events:none;-webkit-user-drag:none;filter:drop-shadow(0 6px 8px rgba(0,0,0,.22))}
 .pal .bod{animation:pfloat 3s ease-in-out infinite;transform-origin:50% 100%;transform-box:fill-box}
 .pal .eyes{animation:blink 4.2s infinite;transform-origin:center;transform-box:fill-box}
 .pal .arm{animation:wave 2.6s ease-in-out infinite;transform-origin:20% 80%;transform-box:fill-box}
@@ -523,14 +523,7 @@ body.talking.pg-calc .pal{opacity:0;pointer-events:none;transition:opacity .25s}
 <div class="modal" id="m1"><div class="sheet" id="s1"></div></div>
 <div class="modal top2" id="m2"><div class="sheet" id="s2"></div></div>
 <div class="modal top3" id="m3"><div class="sheet" id="s3"></div></div>
-<div class="pal" id="pal" role="button" tabindex="0" aria-label="ช่างน้อย แตะเพื่อฟังความรู้ ลากเพื่อย้าย"><svg viewBox="0 0 100 115" aria-hidden="true"><ellipse cx="50" cy="110" rx="26" ry="4.5" fill="#000" opacity=".18"/><g class="bod">
-<path d="M26 104c0-20 10-32 24-32s24 12 24 32z" fill="#e2560d" style="fill:var(--acc)"/><path d="M33 86h34M31 96h38" stroke="#fff3b0" stroke-width="4" stroke-linecap="round"/><path d="M50 74v30" stroke="#b34508" stroke-width="2" opacity=".5"/>
-<g class="arm"><path d="M72 84c8-4 12-10 13-17" stroke="#ffd2a6" stroke-width="7" stroke-linecap="round" fill="none"/><path d="M80 62l9-5 3 4-8 6z" fill="#8a949c"/><rect x="83" y="58" width="5" height="16" rx="2" transform="rotate(30 85 66)" fill="#6b4b2a"/></g>
-<path d="M28 84c-6-3-9-8-9-13" stroke="#ffd2a6" stroke-width="7" stroke-linecap="round" fill="none"/>
-<circle cx="50" cy="48" r="24" fill="#ffd9b3"/><circle cx="35" cy="55" r="4.5" fill="#ff9a9a" opacity=".7"/><circle cx="65" cy="55" r="4.5" fill="#ff9a9a" opacity=".7"/>
-<g class="eyes"><ellipse cx="41" cy="49" rx="3.2" ry="4.2" fill="#2a2420"/><ellipse cx="59" cy="49" rx="3.2" ry="4.2" fill="#2a2420"/><circle cx="42.2" cy="47.4" r="1.2" fill="#fff"/><circle cx="60.2" cy="47.4" r="1.2" fill="#fff"/></g>
-<path d="M44 58q6 6 12 0" stroke="#2a2420" stroke-width="2.4" fill="none" stroke-linecap="round"/>
-<path d="M24 40c0-17 12-26 26-26s26 9 26 26z" fill="#f7c21a"/><path d="M20 40h60" stroke="#e0a800" stroke-width="7" stroke-linecap="round"/><path d="M50 14v26" stroke="#e0a800" stroke-width="5"/><rect x="43" y="24" width="14" height="9" rx="2" fill="#fff" opacity=".9"/><text x="50" y="31.5" font-size="7" font-weight="700" text-anchor="middle" fill="#16191c" font-family="Arial">KCS</text></g></svg></div>
+<div class="pal" id="pal" role="button" tabindex="0" aria-label="น้องเค แตะเพื่อฟังความรู้ ลากเพื่อย้าย"><img class="bod" id="palImg" alt="" draggable="false" src="data:image/svg+xml;base64,"></div>
 <div class="say" id="say" hidden></div>
 <div class="toast" id="toast"></div>
 <input type="file" id="file" hidden>
@@ -1116,7 +1109,7 @@ function tone(seq){ if(!sndOn()) return; try{ AC=AC||new (window.AudioContext||w
     g.gain.setValueAtTime(.0001,t); g.gain.exponentialRampToValueAtTime(v,t+.015); g.gain.exponentialRampToValueAtTime(.0001,t+d); o.connect(g).connect(AC.destination); o.start(t); o.stop(t+d+.02); t+=d*.85 } }catch(e){} }
 const SND={tap:[[880,1250,.09],[1250,1700,.11]],pick:[[420,900,.16,"triangle"]],drop:[[300,160,.12,"triangle",.16],[520,700,.08]],yay:[[660,880,.09],[880,1100,.09],[1100,1500,.16]],hi:[[700,1000,.08],[1000,800,.1]]};
 function palShown(){ const v=ls.get("palOn"); return (v===null?S.pal.on:v)!==false&&S.pal.on }
-function palApply(){ document.body.classList.toggle("nopal",!palShown()); $("#optPal").checked=palShown(); $("#optSnd").checked=sndOn(); palPlace(); }
+function palApply(){ const pi=$("#palImg"), pa=safeUrl(S.ai.avatar); if(pi&&pa&&pi.getAttribute("src")!==pa) pi.src=pa; document.body.classList.toggle("nopal",!palShown()); $("#optPal").checked=palShown(); $("#optSnd").checked=sndOn(); palPlace(); }
 function palBounds(){ return {x0:6,y0:(devOn?44:0)+64,x1:innerWidth-pal.offsetWidth-6,y1:innerHeight-pal.offsetHeight-76} }
 let palX=null,palY=null;
 function palPlace(x,y){ const b=palBounds(), sp=ls.get("palpos");
