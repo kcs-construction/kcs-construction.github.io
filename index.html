@@ -6,9 +6,14 @@
 <title>K.C.S ช่างก่อสร้าง</title>
 <meta name="claude:search" content="แอปและเว็บของแบรนด์รับเหมาก่อสร้าง ลูกค้าดูบริการ ผลงานแบบบ้าน ประเมินงบสร้างบ้าน งวดงาน และแชทถามผู้ช่วย AI ที่ตอบอัตโนมัติ เจ้าของมีโหมดผู้พัฒนาแก้ข้อความ รูป วิดีโอ ลิงก์ และสอนความรู้ให้ AI ได้ มีตัวละครช่างน้อยใส่หมวกนิรภัยที่แตะแล้วเล่าความรู้งานก่อสร้างไม่ซ้ำ มีเสียง และลากย้ายไปวางที่ไหนก็ได้ หน้าตาแบบแอปมือถือ สีส้มเซฟตี้กับเทาเหล็ก">
 <meta name="description" content="K.C.S ช่างก่อสร้าง รับสร้างบ้าน ต่อเติม ซ่อมแซม ทั่วไทย ดูผลงาน ประเมินงบ แชทถามได้ตลอด 24 ชม.">
-<link rel="canonical" href="https://chwratnsrisa-cloud.github.io/kcs-construction/app/">
+<link rel="canonical" href="https://kcs-construction.github.io/">
 <meta property="og:title" content="K.C.S ช่างก่อสร้าง">
-<meta property="og:image" content="https://chwratnsrisa-cloud.github.io/kcs-construction/app/img/cover.jpg">
+<meta property="og:image" content="https://kcs-construction.github.io/img/og.png">
+<meta property="og:url" content="https://kcs-construction.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="th_TH">
+<meta property="og:description" content="รับสร้างบ้าน ต่อเติม ซ่อมแซม ทั่วไทย รับประกันงาน 1 ปี ประเมินงบออนไลน์ได้เลย">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#16191c">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icon-192.png">
@@ -396,7 +401,7 @@ body.talking.pg-calc .pal{opacity:0;pointer-events:none;transition:opacity .25s}
     <div class="hero" id="hero">
       <div class="art" id="heroArt"></div>
       <div class="hin"><span class="badge" id="hBadge"></span><h1 id="hTitle"></h1><p id="hSub"></p>
-        <div class="ctas"><button class="btn" data-go="chat"><svg class="ic"><use href="#i-chat"/></svg>แชทถามเลย</button><a class="btn ghost" id="heroCall"><svg class="ic"><use href="#i-phone"/></svg>โทรหาเรา</a></div>
+        <div class="ctas"><button class="btn" data-go="chat"><svg class="ic"><use href="#i-chat"/></svg>แชทถามเลย</button><a class="btn ghost" id="heroLine" target="_blank" rel="noopener" hidden><svg class="ic"><use href="#i-line"/></svg>LINE</a><a class="btn ghost" id="heroCall"><svg class="ic"><use href="#i-phone"/></svg>โทรหาเรา</a></div>
       </div>
     </div>
     <div class="edrow"><button class="ed" data-ed="brand"><svg class="ic"><use href="#i-edit"/></svg>แก้ปก ชื่อ สี โลโก้</button><button class="ed" data-ed="perks"><svg class="ic"><use href="#i-edit"/></svg>แก้จุดเด่น</button></div>
@@ -408,6 +413,7 @@ body.talking.pg-calc .pal{opacity:0;pointer-events:none;transition:opacity .25s}
     <div class="rail" id="workRail"></div>
     <div class="sec"><h2>ขั้นตอนการทำงาน</h2><span><button class="ed" data-ed="steps"><svg class="ic"><use href="#i-edit"/></svg>แก้</button><button class="link" data-go="steps">รายละเอียด</button></span></div>
     <ol class="flow card" id="steps"></ol>
+    <div id="updSec" hidden><div class="sec"><h2>ความคืบหน้าหน้างาน</h2></div><div id="upd"></div></div>
     <div id="revSec"><div class="sec"><h2>รีวิวลูกค้า</h2><button class="ed" data-ed="reviews"><svg class="ic"><use href="#i-edit"/></svg>แก้</button></div><div id="reviews"></div></div>
     <div class="cta" id="cta"></div>
     <div class="foot" id="foot"></div>
@@ -700,8 +706,10 @@ function render(){
   $("#scope").innerHTML=(S.scope||[]).map(t=>`<li>${esc(t)}</li>`).join("")||`<div class="empty">ยังไม่มีรายละเอียด</div>`;
   $("#steps").innerHTML=S.steps.map(s=>`<li><b>${esc(s.t)}</b></li>`).join("")||`<li><span class="mute">ยังไม่มีขั้นตอน</span></li>`;
   $("#stepsFull").innerHTML=S.steps.map(s=>`<li><div><b>${esc(s.t)}</b>${s.d?`<p>${esc(s.d)}</p>`:""}</div></li>`).join("")||`<li><span class="mute">ยังไม่มีขั้นตอน</span></li>`;
-  $("#revSec").hidden=!S.reviews.length&&!devOn;
+  $("#revSec").hidden=false; { const _lh=lineHref(); $("#heroLine").href=_lh||"#"; $("#heroLine").hidden=!_lh; }
   $("#reviews").innerHTML=S.reviews.map(r=>`<div class="card rev"><div class="av">${safeUrl(r.img)?mediaHTML(r.img):esc((r.n||"?").slice(0,1))}</div><div class="mid"><b>${esc(r.n)}</b><div class="stars">${"★".repeat(Math.max(0,Math.min(5,+r.s||5)))}</div><p>${esc(r.t)}</p>${safeUrl(r.photo)?`<div style="margin-top:8px;border-radius:12px;overflow:hidden">${mediaHTML(r.photo)}</div>`:""}</div></div>`).join("")||`<div class="empty">ยังไม่มีรีวิว${devOn?" — ใส่เฉพาะรีวิวจริงจากลูกค้า":""}</div>`;
+  if(!S.reviews.length){ const _lh=lineHref(); $("#reviews").innerHTML=`<div class="card"><div class="mid"><p class="mute">ยังไม่มีรีวิวลงไว้ ถ้าเคยใช้บริการกับเรา ส่งรีวิวและรูปหน้างานมาให้ได้เลยครับ</p>${_lh?`<a class="btn sm" href="${esc(_lh)}" target="_blank" rel="noopener">${ic("line")}ส่งรีวิวทาง LINE</a>`:""}</div></div>`; }
+  const _up=(S.updates||[]).filter(u=>u&&u.t); $("#updSec").hidden=!_up.length&&!devOn; $("#upd").innerHTML=_up.map(u=>`<div class="card"><small class="mute">${esc(u.d||"")}</small><p>${esc(u.t)}</p>${safeUrl(u.img)?`<img src="${esc(safeUrl(u.img))}" alt="ความคืบหน้าหน้างาน" style="width:100%;border-radius:12px;margin-top:8px">`:""}</div>`).join("")||`<div class="empty">ยังไม่มีอัปเดตหน้างาน</div>`;
   $("#cta").innerHTML=`<h2>คุยเรื่องบ้านของคุณกับเรา</h2><p>${esc([B.area,B.hours].filter(Boolean).join(" · "))}</p><div class="row"><button class="btn" data-go="chat">${ic("chat")}แชท</button>${lh?`<a class="btn ghost" href="${esc(lh)}" target="_blank" rel="noopener">${ic("line")}LINE</a>`:""}<a class="btn ghost" href="${esc(telHref())}">${ic("phone")}โทร</a></div>`;
   const ft=`© ${esc(B.name)} · ${esc(B.area)}`; $("#foot").innerHTML=ft; $("#foot2").innerHTML=ft;
   renderCalc(); renderPay(); renderContact(); renderChatHead(); renderAcct();
