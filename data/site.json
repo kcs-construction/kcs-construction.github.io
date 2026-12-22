@@ -402,6 +402,7 @@
   "videos": [],
   "works": [
     {
+      "id": "kcs-001",
       "area": "36",
       "baths": "1",
       "beds": "2",
@@ -412,23 +413,27 @@
       ],
       "price": "300,000 บาท",
       "t": "บ้านชั้นเดียว 36 ตร.ม. 2 ห้องนอน",
-      "video": ""
+      "video": "",
+      "publishStatus": "published"
     },
     {
+      "id": "kcs-002",
       "area": "20.46",
       "baths": "1",
       "beds": "1",
       "cat": "บ้านชั้นเดียว",
       "d": "พื้นที่อาคาร 20.46 ตร.ม. + ระเบียงหน้าบ้าน 3.10 ตร.ม.\nห้องนอน 1 · ห้องน้ำ 1 · โถงรับแขก/พักผ่อน\nโครงสร้างเหล็ก ยกพื้นสูง 0.50 ม. บนฐานรากแผ่ ค.ส.ล.\nหลังคาจั่ว เมทัลชีท PU ฉนวน 25 มม. ผนังไฟเบอร์ซีเมนต์ลายไม้ พร้อมฉนวนใยแก้ว 3 นิ้ว\nงานไฟฟ้า-สุขาภิบาลครบ พร้อมถังบำบัดสำเร็จรูป มีแบบก่อสร้างครบชุด 9 แผ่น",
       "imgs": [
-        "https://chwratnsrisa-cloud.github.io/kcs-construction/app/img/tna.jpg",
-        "https://chwratnsrisa-cloud.github.io/kcs-construction/app/img/tnb.jpg"
+        "https://kcs-construction.github.io/img/houses/tna.jpg",
+        "https://kcs-construction.github.io/img/houses/tnb.jpg"
       ],
       "price": "สอบถามราคา",
       "t": "บ้านชั้นเดียว 3.00 × 7.50 ม. (Tiny House)",
-      "video": ""
+      "video": "",
+      "publishStatus": "published"
     },
     {
+      "id": "kcs-003",
       "t": "บ้านสไตล์สมัยใหม่ 54 ตร.ม.",
       "area": "54",
       "beds": "2",
@@ -439,9 +444,11 @@
       "imgs": [
         "https://kcs-construction.github.io/img/houses/54.jpg"
       ],
-      "video": ""
+      "video": "",
+      "publishStatus": "published"
     },
     {
+      "id": "kcs-004",
       "t": "บ้านกว้างสบาย 60 ตร.ม.",
       "area": "60",
       "beds": "2",
@@ -450,9 +457,11 @@
       "price": "600,000 บาท",
       "d": "60 ตร.ม. กว้างสบาย เหมาะสำหรับครอบครัว\n2 ห้องนอน · 1 ห้องน้ำ · 1 ห้องนั่งเล่น · 1 ห้องครัว",
       "imgs": [],
-      "video": ""
+      "video": "",
+      "publishStatus": "published"
     },
     {
+      "id": "kcs-005",
       "t": "บ้านแฝดชั้นเดียว 24 ตร.ม.",
       "area": "24",
       "beds": "2",
@@ -463,9 +472,11 @@
       "imgs": [
         "https://kcs-construction.github.io/img/houses/ktwin.jpg"
       ],
-      "video": ""
+      "video": "",
+      "publishStatus": "published"
     },
     {
+      "id": "kcs-006",
       "t": "บ้านสุดคุ้ม สไตล์ใจกลางเมือง 24 ตร.ม.",
       "area": "24",
       "beds": "1",
@@ -476,9 +487,11 @@
       "imgs": [
         "https://kcs-construction.github.io/img/houses/k150.jpg"
       ],
-      "video": ""
+      "video": "",
+      "publishStatus": "published"
     },
     {
+      "id": "kcs-007",
       "t": "บ้านสไตล์มินิมอล 24 ตร.ม.",
       "area": "24",
       "beds": "1",
@@ -489,9 +502,11 @@
       "imgs": [
         "https://kcs-construction.github.io/img/houses/kmini.jpg"
       ],
-      "video": ""
+      "video": "",
+      "publishStatus": "published"
     },
     {
+      "id": "kcs-008",
       "t": "บ้านครบครัน 24 ตร.ม. 2 นอน 2 น้ำ",
       "area": "24",
       "beds": "2",
@@ -502,9 +517,11 @@
       "imgs": [
         "https://kcs-construction.github.io/img/houses/k220.jpg"
       ],
-      "video": ""
+      "video": "",
+      "publishStatus": "published"
     },
     {
+      "id": "kcs-009",
       "t": "ห้องพัก 130,000 บาท/ห้อง",
       "area": "",
       "beds": "1",
@@ -515,9 +532,11 @@
       "imgs": [
         "https://kcs-construction.github.io/img/houses/kroom.jpg"
       ],
-      "video": ""
+      "video": "",
+      "publishStatus": "published"
     },
     {
+      "id": "kcs-010",
       "t": "บ้าน 27 ตร.ม.",
       "area": "27",
       "beds": "",
@@ -528,9 +547,11 @@
       "imgs": [
         "https://kcs-construction.github.io/img/houses/27.jpg"
       ],
-      "video": ""
+      "video": "",
+      "publishStatus": "published"
     },
     {
+      "id": "kcs-011",
       "t": "บ้าน 30 ตร.ม.",
       "area": "30",
       "beds": "",
@@ -541,9 +562,11 @@
       "imgs": [
         "https://kcs-construction.github.io/img/houses/30.jpg"
       ],
-      "video": ""
+      "video": "",
+      "publishStatus": "published"
     },
     {
+      "id": "kcs-012",
       "t": "บ้าน 45 ตร.ม. แบบที่ 1",
       "area": "45",
       "beds": "",
@@ -554,9 +577,11 @@
       "imgs": [
         "https://kcs-construction.github.io/img/houses/45a.jpg"
       ],
-      "video": ""
+      "video": "",
+      "publishStatus": "published"
     },
     {
+      "id": "kcs-013",
       "t": "บ้าน 45 ตร.ม. แบบที่ 2",
       "area": "45",
       "beds": "",
@@ -567,9 +592,11 @@
       "imgs": [
         "https://kcs-construction.github.io/img/houses/45b.jpg"
       ],
-      "video": ""
+      "video": "",
+      "publishStatus": "published"
     },
     {
+      "id": "kcs-014",
       "t": "บ้าน 63 ตร.ม. ห้าแสน แบบที่ 1",
       "area": "63",
       "beds": "",
@@ -580,9 +607,11 @@
       "imgs": [
         "https://kcs-construction.github.io/img/houses/h63a.jpg"
       ],
-      "video": ""
+      "video": "",
+      "publishStatus": "published"
     },
     {
+      "id": "kcs-015",
       "t": "บ้าน 63 ตร.ม. ห้าแสน แบบที่ 2",
       "area": "63",
       "beds": "",
@@ -593,9 +622,11 @@
       "imgs": [
         "https://kcs-construction.github.io/img/houses/h63b.jpg"
       ],
-      "video": ""
+      "video": "",
+      "publishStatus": "published"
     },
     {
+      "id": "kcs-016",
       "t": "บ้าน 97 ตร.ม. เก้าแสนเจ็ด",
       "area": "97",
       "beds": "",
@@ -606,9 +637,11 @@
       "imgs": [
         "https://kcs-construction.github.io/img/houses/h97.jpg"
       ],
-      "video": ""
+      "video": "",
+      "publishStatus": "published"
     },
     {
+      "id": "kcs-017",
       "t": "บ้าน 24 ตร.ม. แสนแปด (ภาพบ้านสีขาว)",
       "area": "24",
       "beds": "",
@@ -619,9 +652,11 @@
       "imgs": [
         "https://kcs-construction.github.io/img/houses/h24a.jpg"
       ],
-      "video": ""
+      "video": "",
+      "publishStatus": "published"
     },
     {
+      "id": "kcs-018",
       "t": "บ้าน 24 ตร.ม. สองแสนสอง (ภาพบ้าน)",
       "area": "24",
       "beds": "",
@@ -632,9 +667,11 @@
       "imgs": [
         "https://kcs-construction.github.io/img/houses/h24b.jpg"
       ],
-      "video": ""
+      "video": "",
+      "publishStatus": "published"
     },
     {
+      "id": "kcs-019",
       "t": "บ้าน 45 ตร.ม. 4 แสน (แปลน 2 ห้องนอน)",
       "area": "45",
       "beds": "",
@@ -645,9 +682,11 @@
       "imgs": [
         "https://kcs-construction.github.io/img/houses/h45c.jpg"
       ],
-      "video": ""
+      "video": "",
+      "publishStatus": "published"
     },
     {
+      "id": "kcs-020",
       "t": "บ้าน 24 ตร.ม. สองแสนแปด (แปลน)",
       "area": "24",
       "beds": "",
@@ -658,9 +697,11 @@
       "imgs": [
         "https://kcs-construction.github.io/img/houses/h24c.jpg"
       ],
-      "video": ""
+      "video": "",
+      "publishStatus": "published"
     },
     {
+      "id": "kcs-021",
       "t": "บ้าน 24 ตร.ม. สองแสน (ภาพบ้านเขียวอ่อน)",
       "area": "24",
       "beds": "",
@@ -671,9 +712,11 @@
       "imgs": [
         "https://kcs-construction.github.io/img/houses/h24d.jpg"
       ],
-      "video": ""
+      "video": "",
+      "publishStatus": "published"
     },
     {
+      "id": "kcs-022",
       "t": "บ้าน 27 ตร.ม. สองแสนสาม",
       "area": "27",
       "beds": "",
@@ -684,9 +727,11 @@
       "imgs": [
         "https://kcs-construction.github.io/img/houses/h27.jpg"
       ],
-      "video": ""
+      "video": "",
+      "publishStatus": "published"
     },
     {
+      "id": "kcs-023",
       "t": "บ้าน 42 ตร.ม. 4 แสน (แปลน)",
       "area": "42",
       "beds": "",
@@ -697,9 +742,11 @@
       "imgs": [
         "https://kcs-construction.github.io/img/houses/h42.jpg"
       ],
-      "video": ""
+      "video": "",
+      "publishStatus": "published"
     },
     {
+      "id": "kcs-024",
       "t": "บ้าน 24 ตร.ม. สองแสนแปด (ภาพภูเขา)",
       "area": "24",
       "beds": "",
@@ -710,9 +757,11 @@
       "imgs": [
         "https://kcs-construction.github.io/img/houses/h24e.jpg"
       ],
-      "video": ""
+      "video": "",
+      "publishStatus": "published"
     },
     {
+      "id": "kcs-025",
       "t": "บ้าน 24 ตร.ม. 150,000 บาท",
       "area": "24",
       "beds": "",
@@ -723,9 +772,11 @@
       "imgs": [
         "https://kcs-construction.github.io/img/houses/h24f.jpg"
       ],
-      "video": ""
+      "video": "",
+      "publishStatus": "published"
     },
     {
+      "id": "kcs-026",
       "t": "บ้าน 80 ตร.ม. 750,000 บาท แบบที่ 1",
       "area": "80",
       "beds": "",
@@ -736,9 +787,11 @@
       "imgs": [
         "https://kcs-construction.github.io/img/houses/h80a.jpg"
       ],
-      "video": ""
+      "video": "",
+      "publishStatus": "published"
     },
     {
+      "id": "kcs-027",
       "t": "บ้าน 80 ตร.ม. 750,000 บาท แบบที่ 2",
       "area": "80",
       "beds": "",
@@ -749,9 +802,11 @@
       "imgs": [
         "https://kcs-construction.github.io/img/houses/h80b.jpg"
       ],
-      "video": ""
+      "video": "",
+      "publishStatus": "published"
     },
     {
+      "id": "kcs-028",
       "t": "บ้าน 30 ตร.ม. 330,000 บาท",
       "area": "30",
       "beds": "",
@@ -762,9 +817,11 @@
       "imgs": [
         "https://kcs-construction.github.io/img/houses/h30.jpg"
       ],
-      "video": ""
+      "video": "",
+      "publishStatus": "published"
     },
     {
+      "id": "kcs-029",
       "t": "บ้าน 36 ตร.ม. 360,000 บาท (แบบห้องเสื้อผ้า)",
       "area": "36",
       "beds": "",
@@ -775,9 +832,11 @@
       "imgs": [
         "https://kcs-construction.github.io/img/houses/k360.jpg"
       ],
-      "video": ""
+      "video": "",
+      "publishStatus": "published"
     },
     {
+      "id": "kcs-030",
       "t": "บ้านสไตล์โมเดิร์น 55 ตร.ม. 550,000 บาท",
       "area": "55",
       "beds": "",
@@ -788,9 +847,11 @@
       "imgs": [
         "https://kcs-construction.github.io/img/houses/k550.jpg"
       ],
-      "video": ""
+      "video": "",
+      "publishStatus": "published"
     },
     {
+      "id": "kcs-031",
       "t": "บ้านสไตล์โมเดิร์น 2 ห้องนอน 660,000 บาท",
       "area": "",
       "beds": "",
@@ -801,9 +862,11 @@
       "imgs": [
         "https://kcs-construction.github.io/img/houses/k660.jpg"
       ],
-      "video": ""
+      "video": "",
+      "publishStatus": "published"
     },
     {
+      "id": "kcs-032",
       "t": "บ้าน 119.5 ตร.ม. 780,000 บาท",
       "area": "119.5",
       "beds": "",
@@ -814,9 +877,11 @@
       "imgs": [
         "https://kcs-construction.github.io/img/houses/k780.jpg"
       ],
-      "video": ""
+      "video": "",
+      "publishStatus": "published"
     },
     {
+      "id": "kcs-033",
       "t": "บ้านสไตล์โมเดิร์น 6x8 ม. 480,000 บาท",
       "area": "48",
       "beds": "",
@@ -827,9 +892,11 @@
       "imgs": [
         "https://kcs-construction.github.io/img/houses/k480.jpg"
       ],
-      "video": ""
+      "video": "",
+      "publishStatus": "published"
     },
     {
+      "id": "kcs-034",
       "t": "บ้านสวย สไตล์โมเดิร์น 60 ตร.ม. 600,000 บาท",
       "area": "60",
       "beds": "",
@@ -840,7 +907,8 @@
       "imgs": [
         "https://kcs-construction.github.io/img/houses/k600.jpg"
       ],
-      "video": ""
+      "video": "",
+      "publishStatus": "published"
     }
   ]
 }
