@@ -430,7 +430,7 @@
       "price": "สอบถามราคา",
       "t": "บ้านชั้นเดียว 3.00 × 7.50 ม. (Tiny House)",
       "video": "",
-      "publishStatus": "published"
+      "publishStatus": "unpublished"
     },
     {
       "id": "kcs-003",
@@ -458,7 +458,7 @@
       "d": "60 ตร.ม. กว้างสบาย เหมาะสำหรับครอบครัว\n2 ห้องนอน · 1 ห้องน้ำ · 1 ห้องนั่งเล่น · 1 ห้องครัว",
       "imgs": [],
       "video": "",
-      "publishStatus": "published"
+      "publishStatus": "unpublished"
     },
     {
       "id": "kcs-005",
@@ -486,6 +486,7 @@
       "price": "150,000 บาท",
       "d": "24 ตร.ม. เล็ก แต่มีครบ ทำเลทอง\n1 ห้องนอน · 1 ห้องน้ำ · 1 ห้องนั่งเล่น · 1 ห้องครัว",
       "imgs": [
+        "https://kcs-construction.github.io/img/covers/kcs-006.jpg",
         "https://kcs-construction.github.io/img/houses/k150.jpg"
       ],
       "video": "",
@@ -501,6 +502,7 @@
       "price": "180,000 บาท",
       "d": "24 ตร.ม. ครบครัน สวยทันสมัย\n1 ห้องนอน · 1 ห้องน้ำ · 1 ห้องโถง · 1 ห้องครัว",
       "imgs": [
+        "https://kcs-construction.github.io/img/covers/kcs-007.jpg",
         "https://kcs-construction.github.io/img/houses/kmini.jpg"
       ],
       "video": "",
