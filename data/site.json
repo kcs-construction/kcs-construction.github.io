@@ -858,10 +858,12 @@
       "price": "550,000 บาท",
       "d": "บ้านสไตล์โมเดิร์น 55 ตร.ม. 550,000 บาท ราคาตามป้ายในรูป",
       "imgs": [
+        "https://kcs-construction.github.io/img/covers/kcs-030.jpg",
         "https://kcs-construction.github.io/img/houses/k550.jpg"
       ],
       "video": "",
-      "publishStatus": "published"
+      "publishStatus": "published",
+      "cover": "https://kcs-construction.github.io/img/covers/kcs-030.jpg"
     },
     {
       "id": "kcs-031",
