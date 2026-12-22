@@ -754,7 +754,7 @@ function render(){
   const ft=`© ${esc(B.name)} · ${esc(B.area)}`; $("#foot").innerHTML=ft; $("#foot2").innerHTML=ft;
   renderCalc(); renderPay(); renderContact(); renderChatHead(); renderAcct();
 }
-function workCard(w,i){ const m=(w.imgs||[]).map(safeUrl).find(Boolean)||"", v=w.video;
+function workCard(w,i){ const m=safeUrl(w.cover)||(w.imgs||[]).map(safeUrl).find(Boolean)||"", v=w.video;
   return `<button class="work" data-work="${i}"><div class="pic">${m?mediaHTML(m,{alt:w.t}):houseSVG(i)}${w.cat?`<span class="tagc">${esc(w.cat)}${w.sample?" · ตัวอย่าง":""}</span>`:""}${v?`<span class="vplay">${ic("play")}</span>`:""}</div>
   <div class="t"><b>${esc(w.t)}</b><div class="meta">${[w.area&&w.area+" ตร.ม.",w.beds&&w.beds+" ห้องนอน",w.baths&&w.baths+" ห้องน้ำ"].filter(Boolean).map(esc).join(" · ")}</div>${w.price?`<div class="pr">${esc(w.price)}</div>`:""}</div></button>`}
 let wCat="", FAV=ls.get("fav")||[];
@@ -839,7 +839,7 @@ document.addEventListener("keydown",e=>{ if(e.key==="Escape"){const o=$$(".modal
 const head=(t,extra="")=>`<div class="sh"><h2>${esc(t)}</h2>${extra}<button class="x" data-close aria-label="ปิด">${ic("x")}</button></div>`;
 
 function showWork(i){ const w=S.works[i]; if(!w) return;
-  const media=[...(w.imgs||[]).map(safeUrl).filter(Boolean).map(u=>mediaHTML(u,{alt:w.t})),...(w.video?[mediaHTML(w.video,{embed:1,video:isVid(w.video)})]:[])];
+  const cov=safeUrl(w.cover), imgsU=(w.imgs||[]).map(safeUrl).filter(Boolean).filter(u=>u!==cov), media=[...(cov?[cov]:[]).concat(imgsU).map(u=>mediaHTML(u,{alt:w.t})),...(w.video?[mediaHTML(w.video,{embed:1,video:isVid(w.video)})]:[])];
   if(!media.length) media.push(houseSVG(i));
   openM(1,head(w.t)+`<div class="gal fit" id="gal">${media.map(m=>`<div>${m}</div>`).join("")}</div>
    ${media.length>1?`<div class="galnav"><button class="btn sm soft" data-gal="-1">${ic("left")}</button><span class="xs mute">${media.length} รายการ เลื่อนดูได้</span><button class="btn sm soft" data-gal="1">${ic("right")}</button></div>`:""}
@@ -892,7 +892,7 @@ const F={
  contact:[["phone","เบอร์โทร"],["line","LINE ID"],["lineUrl","ลิงก์ LINE (ถ้ามี เช่น lin.ee/…)","url"],["facebook","ลิงก์เพจเฟซบุ๊ก","url"],["tiktok","ลิงก์ TikTok","url"],["youtube","ลิงก์ YouTube","url"],["map","ลิงก์ Google Maps","url"],["email","อีเมล"]],
  perks:{label:"จุดเด่นใต้ปก",f:[["t","หัวข้อ"],["d","คำอธิบายสั้น"]]},
  services:{label:"บริการ",f:[["t","ชื่อบริการ"],["d","คำอธิบาย","area"],["ic","ไอคอน","icon"],["img","รูป (แทนไอคอน)","img"]]},
- works:{label:"ผลงาน / แบบบ้าน",f:[["t","ชื่องาน"],["cat","หมวด (เช่น บ้านชั้นเดียว, ต่อเติม)"],["price","ราคา (ข้อความ)"],["area","พื้นที่ ตร.ม."],["beds","ห้องนอน"],["baths","ห้องน้ำ"],["d","รายละเอียด","area"],["imgs","รูปภาพ (หลายรูป)","imgs"],["video","วิดีโอ (อัปโหลด หรือลิงก์ YouTube/TikTok)","vid"],["sample","แสดงป้าย 'ตัวอย่าง'","bool"]]},
+ works:{label:"ผลงาน / แบบบ้าน",f:[["t","ชื่องาน"],["cat","หมวด (เช่น บ้านชั้นเดียว, ต่อเติม)"],["price","ราคา (ข้อความ)"],["area","พื้นที่ ตร.ม."],["beds","ห้องนอน"],["baths","ห้องน้ำ"],["d","รายละเอียด","area"],["imgs","รูปภาพ (หลายรูป)","imgs"],["cover","หน้าปกการ์ด (ลิงก์รูปที่ล็อกไว้ เว้นว่าง = ใช้รูปแรก)"],["video","วิดีโอ (อัปโหลด หรือลิงก์ YouTube/TikTok)","vid"],["sample","แสดงป้าย 'ตัวอย่าง'","bool"]]},
  videos:{label:"วิดีโอและเรื่องน่ารู้",f:[["t","หัวข้อ"],["d","คำอธิบาย","area"],["url","วิดีโอหรือรูป (อัปโหลด หรือลิงก์)","vid"]]},
  steps:{label:"ขั้นตอนการทำงาน",f:[["t","ขั้นตอน"],["d","รายละเอียด","area"]]},
  reviews:{label:"รีวิวลูกค้า (ใส่เฉพาะของจริง)",f:[["n","ชื่อลูกค้า"],["s","ดาว 1-5","num"],["t","ข้อความรีวิว","area"],["img","รูปลูกค้า","img"],["photo","รูปงาน","img"]]},
