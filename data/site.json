@@ -461,7 +461,7 @@
       "price": "200,000 บาท",
       "d": "24 ตร.ม. บ้านแฝดชั้นเดียว 2 นอน 1 น้ำ\n2 ห้องนอน · 1 ห้องน้ำ · 1 ห้องครัว · 1 ห้องนั่งเล่น",
       "imgs": [
-        "https://kcs-construction.github.io/img/houses/24a.jpg"
+        "https://kcs-construction.github.io/img/houses/ktwin.jpg"
       ],
       "video": ""
     },
@@ -474,7 +474,7 @@
       "price": "150,000 บาท",
       "d": "24 ตร.ม. เล็ก แต่มีครบ ทำเลทอง\n1 ห้องนอน · 1 ห้องน้ำ · 1 ห้องนั่งเล่น · 1 ห้องครัว",
       "imgs": [
-        "https://kcs-construction.github.io/img/houses/24b.jpg"
+        "https://kcs-construction.github.io/img/houses/k150.jpg"
       ],
       "video": ""
     },
@@ -486,7 +486,9 @@
       "cat": "บ้านชั้นเดียว",
       "price": "180,000 บาท",
       "d": "24 ตร.ม. ครบครัน สวยทันสมัย\n1 ห้องนอน · 1 ห้องน้ำ · 1 ห้องโถง · 1 ห้องครัว",
-      "imgs": [],
+      "imgs": [
+        "https://kcs-construction.github.io/img/houses/kmini.jpg"
+      ],
       "video": ""
     },
     {
@@ -497,7 +499,9 @@
       "cat": "บ้านชั้นเดียว",
       "price": "220,000 บาท",
       "d": "24 ตร.ม. 2 นอน 2 น้ำ ครบครัน สบาย\n2 ห้องนอน · 2 ห้องน้ำ · 1 ห้องครัว · 1 ห้องนั่งเล่น",
-      "imgs": [],
+      "imgs": [
+        "https://kcs-construction.github.io/img/houses/k220.jpg"
+      ],
       "video": ""
     },
     {
@@ -508,7 +512,9 @@
       "cat": "ห้องพัก",
       "price": "130,000 บาท/ห้อง",
       "d": "อบอุ่น คุ้มค่า ลงตัวทุกพื้นที่\nห้องนอน · ห้องน้ำในตัว · เครื่องทำน้ำอุ่น · ตู้เสื้อผ้า",
-      "imgs": [],
+      "imgs": [
+        "https://kcs-construction.github.io/img/houses/kroom.jpg"
+      ],
       "video": ""
     },
     {
@@ -755,6 +761,84 @@
       "d": "บ้าน 30 ตร.ม. 330,000 บาท ราคาตามป้ายในรูป",
       "imgs": [
         "https://kcs-construction.github.io/img/houses/h30.jpg"
+      ],
+      "video": ""
+    },
+    {
+      "t": "บ้าน 36 ตร.ม. 360,000 บาท (แบบห้องเสื้อผ้า)",
+      "area": "36",
+      "beds": "",
+      "baths": "",
+      "cat": "บ้านชั้นเดียว",
+      "price": "360,000 บาท",
+      "d": "บ้าน 36 ตร.ม. 360,000 บาท (แบบห้องเสื้อผ้า) ราคาตามป้ายในรูป",
+      "imgs": [
+        "https://kcs-construction.github.io/img/houses/k360.jpg"
+      ],
+      "video": ""
+    },
+    {
+      "t": "บ้านสไตล์โมเดิร์น 55 ตร.ม. 550,000 บาท",
+      "area": "55",
+      "beds": "",
+      "baths": "",
+      "cat": "บ้านชั้นเดียว",
+      "price": "550,000 บาท",
+      "d": "บ้านสไตล์โมเดิร์น 55 ตร.ม. 550,000 บาท ราคาตามป้ายในรูป",
+      "imgs": [
+        "https://kcs-construction.github.io/img/houses/k550.jpg"
+      ],
+      "video": ""
+    },
+    {
+      "t": "บ้านสไตล์โมเดิร์น 2 ห้องนอน 660,000 บาท",
+      "area": "",
+      "beds": "",
+      "baths": "",
+      "cat": "บ้านชั้นเดียว",
+      "price": "660,000 บาท",
+      "d": "บ้านสไตล์โมเดิร์น 2 ห้องนอน 660,000 บาท ราคาตามป้ายในรูป",
+      "imgs": [
+        "https://kcs-construction.github.io/img/houses/k660.jpg"
+      ],
+      "video": ""
+    },
+    {
+      "t": "บ้าน 119.5 ตร.ม. 780,000 บาท",
+      "area": "119.5",
+      "beds": "",
+      "baths": "",
+      "cat": "บ้านชั้นเดียว",
+      "price": "780,000 บาท",
+      "d": "บ้าน 119.5 ตร.ม. 780,000 บาท ราคาตามป้ายในรูป",
+      "imgs": [
+        "https://kcs-construction.github.io/img/houses/k780.jpg"
+      ],
+      "video": ""
+    },
+    {
+      "t": "บ้านสไตล์โมเดิร์น 6x8 ม. 480,000 บาท",
+      "area": "48",
+      "beds": "",
+      "baths": "",
+      "cat": "บ้านชั้นเดียว",
+      "price": "480,000 บาท",
+      "d": "บ้านสไตล์โมเดิร์น 6x8 ม. 480,000 บาท ราคาตามป้ายในรูป",
+      "imgs": [
+        "https://kcs-construction.github.io/img/houses/k480.jpg"
+      ],
+      "video": ""
+    },
+    {
+      "t": "บ้านสวย สไตล์โมเดิร์น 60 ตร.ม. 600,000 บาท",
+      "area": "60",
+      "beds": "",
+      "baths": "",
+      "cat": "บ้านชั้นเดียว",
+      "price": "600,000 บาท",
+      "d": "บ้านสวย สไตล์โมเดิร์น 60 ตร.ม. 600,000 บาท ราคาตามป้ายในรูป",
+      "imgs": [
+        "https://kcs-construction.github.io/img/houses/k600.jpg"
       ],
       "video": ""
     }
