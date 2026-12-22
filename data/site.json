@@ -562,6 +562,201 @@
         "https://kcs-construction.github.io/img/houses/45b.jpg"
       ],
       "video": ""
+    },
+    {
+      "t": "บ้าน 63 ตร.ม. ห้าแสน แบบที่ 1",
+      "area": "63",
+      "beds": "",
+      "baths": "",
+      "cat": "บ้านชั้นเดียว",
+      "price": "500,000 บาท",
+      "d": "บ้าน 63 ตร.ม. ห้าแสน แบบที่ 1 ราคาตามป้ายในรูป",
+      "imgs": [
+        "https://kcs-construction.github.io/img/houses/h63a.jpg"
+      ],
+      "video": ""
+    },
+    {
+      "t": "บ้าน 63 ตร.ม. ห้าแสน แบบที่ 2",
+      "area": "63",
+      "beds": "",
+      "baths": "",
+      "cat": "บ้านชั้นเดียว",
+      "price": "500,000 บาท",
+      "d": "บ้าน 63 ตร.ม. ห้าแสน แบบที่ 2 ราคาตามป้ายในรูป",
+      "imgs": [
+        "https://kcs-construction.github.io/img/houses/h63b.jpg"
+      ],
+      "video": ""
+    },
+    {
+      "t": "บ้าน 97 ตร.ม. แปดแสนห้า",
+      "area": "97",
+      "beds": "",
+      "baths": "",
+      "cat": "บ้านชั้นเดียว",
+      "price": "850,000 บาท",
+      "d": "บ้าน 97 ตร.ม. แปดแสนห้า ราคาตามป้ายในรูป",
+      "imgs": [
+        "https://kcs-construction.github.io/img/houses/h97.jpg"
+      ],
+      "video": ""
+    },
+    {
+      "t": "บ้าน 24 ตร.ม. แสนแปด (ภาพบ้านสีขาว)",
+      "area": "24",
+      "beds": "",
+      "baths": "",
+      "cat": "บ้านชั้นเดียว",
+      "price": "180,000 บาท",
+      "d": "บ้าน 24 ตร.ม. แสนแปด (ภาพบ้านสีขาว) ราคาตามป้ายในรูป",
+      "imgs": [
+        "https://kcs-construction.github.io/img/houses/h24a.jpg"
+      ],
+      "video": ""
+    },
+    {
+      "t": "บ้าน 24 ตร.ม. สองแสนสอง (ภาพบ้าน)",
+      "area": "24",
+      "beds": "",
+      "baths": "",
+      "cat": "บ้านชั้นเดียว",
+      "price": "200,000 บาท",
+      "d": "บ้าน 24 ตร.ม. สองแสนสอง (ภาพบ้าน) ราคาตามป้ายในรูป",
+      "imgs": [
+        "https://kcs-construction.github.io/img/houses/h24b.jpg"
+      ],
+      "video": ""
+    },
+    {
+      "t": "บ้าน 45 ตร.ม. 4 แสน (แปลน 2 ห้องนอน)",
+      "area": "45",
+      "beds": "",
+      "baths": "",
+      "cat": "บ้านชั้นเดียว",
+      "price": "400,000 บาท",
+      "d": "บ้าน 45 ตร.ม. 4 แสน (แปลน 2 ห้องนอน) ราคาตามป้ายในรูป",
+      "imgs": [
+        "https://kcs-construction.github.io/img/houses/h45c.jpg"
+      ],
+      "video": ""
+    },
+    {
+      "t": "บ้าน 24 ตร.ม. สองแสนแปด (แปลน)",
+      "area": "24",
+      "beds": "",
+      "baths": "",
+      "cat": "บ้านชั้นเดียว",
+      "price": "180,000 บาท",
+      "d": "บ้าน 24 ตร.ม. สองแสนแปด (แปลน) ราคาตามป้ายในรูป",
+      "imgs": [
+        "https://kcs-construction.github.io/img/houses/h24c.jpg"
+      ],
+      "video": ""
+    },
+    {
+      "t": "บ้าน 24 ตร.ม. สองแสน (ภาพบ้านเขียวอ่อน)",
+      "area": "24",
+      "beds": "",
+      "baths": "",
+      "cat": "บ้านชั้นเดียว",
+      "price": "200,000 บาท",
+      "d": "บ้าน 24 ตร.ม. สองแสน (ภาพบ้านเขียวอ่อน) ราคาตามป้ายในรูป",
+      "imgs": [
+        "https://kcs-construction.github.io/img/houses/h24d.jpg"
+      ],
+      "video": ""
+    },
+    {
+      "t": "บ้าน 27 ตร.ม. สองแสนสาม",
+      "area": "27",
+      "beds": "",
+      "baths": "",
+      "cat": "บ้านชั้นเดียว",
+      "price": "230,000 บาท",
+      "d": "บ้าน 27 ตร.ม. สองแสนสาม ราคาตามป้ายในรูป",
+      "imgs": [
+        "https://kcs-construction.github.io/img/houses/h27.jpg"
+      ],
+      "video": ""
+    },
+    {
+      "t": "บ้าน 42 ตร.ม. 4 แสน (แปลน)",
+      "area": "42",
+      "beds": "",
+      "baths": "",
+      "cat": "บ้านชั้นเดียว",
+      "price": "400,000 บาท",
+      "d": "บ้าน 42 ตร.ม. 4 แสน (แปลน) ราคาตามป้ายในรูป",
+      "imgs": [
+        "https://kcs-construction.github.io/img/houses/h42.jpg"
+      ],
+      "video": ""
+    },
+    {
+      "t": "บ้าน 24 ตร.ม. สองแสนแปด (ภาพภูเขา)",
+      "area": "24",
+      "beds": "",
+      "baths": "",
+      "cat": "บ้านชั้นเดียว",
+      "price": "180,000 บาท",
+      "d": "บ้าน 24 ตร.ม. สองแสนแปด (ภาพภูเขา) ราคาตามป้ายในรูป",
+      "imgs": [
+        "https://kcs-construction.github.io/img/houses/h24e.jpg"
+      ],
+      "video": ""
+    },
+    {
+      "t": "บ้าน 24 ตร.ม. 150,000 บาท",
+      "area": "24",
+      "beds": "",
+      "baths": "",
+      "cat": "บ้านชั้นเดียว",
+      "price": "150,000 บาท",
+      "d": "บ้าน 24 ตร.ม. 150,000 บาท ราคาตามป้ายในรูป",
+      "imgs": [
+        "https://kcs-construction.github.io/img/houses/h24f.jpg"
+      ],
+      "video": ""
+    },
+    {
+      "t": "บ้าน 80 ตร.ม. 750,000 บาท แบบที่ 1",
+      "area": "80",
+      "beds": "",
+      "baths": "",
+      "cat": "บ้านชั้นเดียว",
+      "price": "750,000 บาท",
+      "d": "บ้าน 80 ตร.ม. 750,000 บาท แบบที่ 1 ราคาตามป้ายในรูป",
+      "imgs": [
+        "https://kcs-construction.github.io/img/houses/h80a.jpg"
+      ],
+      "video": ""
+    },
+    {
+      "t": "บ้าน 80 ตร.ม. 750,000 บาท แบบที่ 2",
+      "area": "80",
+      "beds": "",
+      "baths": "",
+      "cat": "บ้านชั้นเดียว",
+      "price": "750,000 บาท",
+      "d": "บ้าน 80 ตร.ม. 750,000 บาท แบบที่ 2 ราคาตามป้ายในรูป",
+      "imgs": [
+        "https://kcs-construction.github.io/img/houses/h80b.jpg"
+      ],
+      "video": ""
+    },
+    {
+      "t": "บ้าน 30 ตร.ม. 330,000 บาท",
+      "area": "30",
+      "beds": "",
+      "baths": "",
+      "cat": "บ้านชั้นเดียว",
+      "price": "330,000 บาท",
+      "d": "บ้าน 30 ตร.ม. 330,000 บาท ราคาตามป้ายในรูป",
+      "imgs": [
+        "https://kcs-construction.github.io/img/houses/h30.jpg"
+      ],
+      "video": ""
     }
   ]
 }
